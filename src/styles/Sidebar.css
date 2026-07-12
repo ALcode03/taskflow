@@ -1,0 +1,32 @@
+.links{
+    background-color: rgb(142, 146, 162);
+}
+
+.mb-2 {
+    color: rgb(20, 23, 40);
+    text-align: center;
+    text-decoration: none;
+    font-size:medium;
+    font-weight: bolder;
+}
+
+.mb-2:hover {
+    color: rgb(115, 111, 156);
+}
+
+.sidebar {
+  display: none;
+  flex-direction: column;
+}
+
+.sidebar-open {
+  display: flex !important;
+  flex-direction: column;
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    display: flex !important;
+    flex-direction: row;
+  }
+}
