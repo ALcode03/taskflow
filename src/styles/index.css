@@ -1,0 +1,6 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body{
+    background-color: rgb(23, 23, 34); 
+    align-items: center;
+}

@@ -1,0 +1,17 @@
+.navbar{
+   background-color: rgb(23, 23, 34); 
+}
+
+.header {
+    color: #fff;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:medium;
+    font-weight:bold;
+    position: relative;
+    top: 5px;
+    padding: 18px;
+}
+
+.h-6 {
+    color: #fff;
+}
